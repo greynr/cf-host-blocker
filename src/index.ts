@@ -23,6 +23,7 @@ export const DEFAULT_DENIED_HOSTS: readonly string[] = [
   "fallback.shawn.pp.ua",
   "fallback.shawnhillary.my",
   "fallback.zxen.dpdns.org",
+  "route-bear.pixels.de5.net",
   "route-cats.pixels.de5.net",
   "route-honey.pixels.de5.net",
   "route-polar.pixels.de5.net",

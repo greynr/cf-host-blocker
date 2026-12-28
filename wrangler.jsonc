@@ -30,6 +30,7 @@
     { "pattern": "fallback.shawn.pp.ua/*", "zone_name": "shawn.pp.ua" },
     { "pattern": "fallback.shawnhillary.my/*", "zone_name": "shawnhillary.my" },
     { "pattern": "fallback.zxen.dpdns.org/*", "zone_name": "zxen.dpdns.org" },
+    { "pattern": "route-bear.pixels.de5.net/*", "zone_name": "pixels.de5.net" },
     { "pattern": "route-cats.pixels.de5.net/*", "zone_name": "pixels.de5.net" },
     { "pattern": "route-honey.pixels.de5.net/*", "zone_name": "pixels.de5.net" },
     { "pattern": "route-polar.pixels.de5.net/*", "zone_name": "pixels.de5.net" },
